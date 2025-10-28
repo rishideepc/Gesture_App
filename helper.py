@@ -2,7 +2,7 @@ import cv2
 import mediapipe as mp
 import time
 
-class handDectector():
+class handDetector():
     def __init__(self, mode=False, maxHands=2, detectionCon=0.5, trackCon=0.5):
         self.mode = mode 
         self.maxHands = maxHands
@@ -48,7 +48,7 @@ def main():
     pTime = 0
     cTime = 0
     cap = cv2.VideoCapture(0)
-    detector = handDectector()
+    detector = handDetector()
     while True:
         success, img = cap.read()
         img = detector.findHands(img)
