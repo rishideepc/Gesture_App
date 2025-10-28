@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec.backup
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# PyInstaller
+*.manifest
+*.spec.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kivy
+*.kv~
+.buildozer/
+
+# Project specific
+CODEBASE_ANALYSIS_REPORT.txt
